@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="dashboard">
+    <h1>👨‍🏫 Teacher Dashboard</h1>
+    <p>Add today’s class details. AI handles the rest.</p>
+
+    <form class="glass-form">
+        <label>Class Topic</label>
+        <input type="text" placeholder="e.g. Operating Systems – Deadlock" required>
+
+        <label>Short Description</label>
+        <textarea placeholder="Explain what was covered in class..." rows="4"></textarea>
+
+        <label>Upload Notes / Resources</label>
+        <input type="file" accept=".pdf,.ppt,.pptx,.doc,.docx">
+
+        <button type="button" class="btn primary">
+            Generate 5-Min Summary
+        </button>
+    </form>
+</section>
+
+</body>
+</html>

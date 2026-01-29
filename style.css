@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("bg.png") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(15,23,42,0.6),
+        rgba(15,23,42,0.9)
+    );
+}
+
+.content {
+    position: relative;
+    text-align: center;
+    max-width: 900px;
+    padding: 20px;
+    animation: fadeUp 1s ease;
+}
+
+.content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.content h1 span {
+    color: #6366f1;
+}
+
+.content p {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    opacity: 0.85;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 35px;
+}
+
+.btn {
+    padding: 14px 30px;
+    margin: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.primary {
+    background: linear-gradient(135deg, #6366f1, #3b82f6);
+    color: white;
+}
+
+.secondary {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* SECTIONS */
+.problem, .demo {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.problem p {
+    max-width: 700px;
+    margin: 20px auto;
+    opacity: 0.85;
+}
+
+/* SOLUTION CARDS */
+.solution {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 60px 20px;
+}
+
+.card {
+    width: 280px;
+    padding: 30px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    text-align: center;
+    animation: fadeUp 0.8s ease;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    padding: 30px;
+    text-align: center;
+    opacity: 0.6;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.dashboard {
+    min-height: 100vh;
+    padding: 80px 20px;
+    text-align: center;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #f8fafc;
+    font-family: 'Poppins', sans-serif;
+}
+
+.glass-form, .glass-card {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(15,23,42,0.85);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-align: left;
+}
+
+.glass-form label {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.glass-form input,
+.glass-form textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.summary {
+    margin: 20px 0;
+    line-height: 1.6;
+}
